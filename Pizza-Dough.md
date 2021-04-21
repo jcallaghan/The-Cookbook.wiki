@@ -1,1 +1,1 @@
-[Ooni sourdough dough balls](https://github.com/jcallaghan/recipes/issues/169)
+- [Ooni sourdough dough balls](https://github.com/jcallaghan/recipes/issues/169)
