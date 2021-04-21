@@ -1,5 +1,5 @@
 * [Pizza](./pizza)
   * Equipment
   * [Incredients](./pizza-ingredients)
-  * Dough
+  * [Dough](./pizza-dough)
   * Recipes
