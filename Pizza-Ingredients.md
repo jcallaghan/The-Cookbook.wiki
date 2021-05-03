@@ -10,3 +10,9 @@
 - Red peppers, sliced
 - Sweetcorn
 - Chilli, finely sliced
+
+## Sides
+- Rocket salad leaves
+- Balsamiq glaze
+- Chilli oil
+- [Garlic and herb dip (#174)](https://github.com/jcallaghan/Recipes/issues/174)
