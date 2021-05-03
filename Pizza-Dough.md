@@ -1,6 +1,6 @@
 - Bulk prove
 - Cold temperature (CT) / room temperature (RT)
-- Balling
+- [Balling up](https://www.youtube.com/watch?v=VusTc9DnqOA)
 
 ## Ball sizes
 - 10-12" pizza = 210-230g
