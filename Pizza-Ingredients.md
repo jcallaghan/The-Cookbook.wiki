@@ -1,12 +1,12 @@
-## Tomato base 
-- 400g (1 x can) San Marsano tomatoes (some use passata others use can of tomatoes, a purist will say San Marsano tomatoes)
-- Seasoning salt (1 tsp), white pepper, and crushed black pepper
-- Pinch of sugar
-- 2 or 3 garlic cloves, crushed or finely chopped 
-- Sauté garlic, fresh basil (and finely diced onion) until soft then add the tomatoes and the sugar (2 tsp)
-- Don't blend as the texture can become mousse-like
+## Core Ingredients
+- [Tomato sauce base (#145)](https://github.com/jcallaghan/Recipes/issues/145) 
+- San Marzano tomatoes
+- Shredded Mozzarella
+- Mozzarella balls
 
-### Suggestions
-1. San Narsano tomatoes
-1. Pizza Express 
-1. Passata
+## Toppings
+- Fresh basil
+- Pepperoni
+- Red peppers, sliced
+- Sweetcorn
+- Chilli, finely sliced
