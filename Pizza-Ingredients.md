@@ -1,5 +1,6 @@
 ## Core Ingredients
 - [Tomato sauce base (#145)](https://github.com/jcallaghan/Recipes/issues/145) 
+- Nduja paste
 - San Marzano tomatoes
 - Shredded Mozzarella
 - Mozzarella balls
