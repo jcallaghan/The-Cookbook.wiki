@@ -16,3 +16,7 @@
 - Balsamiq glaze
 - Chilli oil
 - [Garlic and herb dip (#174)](https://github.com/jcallaghan/Recipes/issues/174)
+
+## Suppliers
+- https://www.adimaria.co.uk/
+- https://www.delicatezza.co.uk/collections/home-pizza-making
